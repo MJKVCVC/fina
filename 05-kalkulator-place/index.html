@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kalkulator obračuna plaće – bruto u neto (2026.)</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <h1>Kalkulator obračuna plaće</h1>
+  <p>Izračun neto plaće iz bruto iznosa prema pravilima za 2026. u Republici Hrvatskoj</p>
+</header>
+
+<main class="wrap">
+  <section class="card unos no-print">
+    <h2>1. Podaci o radniku</h2>
+    <label>Ime i prezime radnika (za obračunsku listu)
+      <input id="ime" type="text" placeholder="npr. Ana Primjer">
+    </label>
+    <label>Obračunsko razdoblje
+      <input id="razdoblje" type="month" value="2026-11">
+    </label>
+    <label>Bruto plaća (EUR)
+      <input id="bruto" type="number" min="0" step="0.01" value="1500">
+    </label>
+    <label class="chk"><input id="drugiStup" type="checkbox" checked> Radnik je u II. mirovinskom stupu</label>
+    <label class="chk"><input id="olaksicaNiska" type="checkbox" checked> Primijeni olakšicu MIO I. stupa za niže plaće (bruto do 1.300 €)</label>
+
+    <h2>2. Osobni odbitak</h2>
+    <label>Broj uzdržavane djece
+      <input id="djeca" type="number" min="0" max="15" value="0">
+    </label>
+    <label>Broj ostalih uzdržavanih članova obitelji
+      <input id="clanovi" type="number" min="0" max="10" value="0">
+    </label>
+    <label>Invaliditet radnika
+      <select id="invaliditet">
+        <option value="0">nema</option>
+        <option value="0.3">invalid (koef. 0,3)</option>
+        <option value="1">100 % invaliditet (koef. 1,0)</option>
+      </select>
+    </label>
+    <label>Djeca/članovi s invaliditetom (broj)
+      <input id="invClanovi" type="number" min="0" max="10" value="0">
+    </label>
+
+    <h2>3. Porez na dohodak</h2>
+    <label>Dob radnika (olakšica za mlade)
+      <select id="mladi">
+        <option value="0">31 godina ili više</option>
+        <option value="1">do navršenih 25 godina (100 % oslobođenje)</option>
+        <option value="0.5">od 26 do navršenih 30 godina (50 % oslobođenje)</option>
+      </select>
+    </label>
+    <label>Niža stopa poreza (%) – ovisi o gradu/općini prebivališta
+      <input id="nizaStopa" type="number" min="15" max="23" step="0.1" value="20">
+    </label>
+    <label>Viša stopa poreza (%) – za osnovicu iznad 5.000 € mjesečno
+      <input id="visaStopa" type="number" min="25" max="33" step="0.1" value="30">
+    </label>
+    <p class="hint">Stope propisuje grad/općina prebivališta (raspon niže 15–23 %, više 25–33 %). Ako nije odlučeno, primjenjuju se 20 % i 30 %. Stvarne stope za svoje mjesto provjeri na stranici Porezne uprave.</p>
+    <div class="btns">
+      <button id="izracunaj" type="button">Izračunaj</button>
+      <button id="ispis" type="button" class="sec">Ispiši obračunsku listu</button>
+    </div>
+  </section>
+
+  <section class="card lista" id="lista">
+    <h2>Obračunska lista</h2>
+    <p class="meta" id="meta"></p>
+    <table id="tablica"></table>
+    <div class="neto"><span>NETO PLAĆA ZA ISPLATU</span><strong id="neto">–</strong></div>
+    <div class="graf" id="graf" aria-label="Raspodjela bruto plaće"></div>
+    <p class="hint">Izračun je informativan i služi za učenje. Ne uključuje dodatke (prijevoz, prehrana, prekovremeni rad) ni neoporezive primitke.</p>
+  </section>
+</main>
+
+<footer class="foot no-print">Maja Kovačević · projekt web kalkulatora (HTML, CSS, JavaScript) · objavljeno na GitHub Pages</footer>
+<script src="app.js"></script>
+</body>
+</html>
