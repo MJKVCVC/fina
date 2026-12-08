@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maja Kovačević – projekti: financije i rad s klijentima</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Segoe UI", Roboto, Arial, sans-serif; background: #f3f5f9; color: #1d2433; }
+  header { background: linear-gradient(135deg, #1f3864, #2f5597); color: #fff; padding: 46px 20px 40px; text-align: center; }
+  header h1 { margin: 0 0 8px; font-size: 2rem; letter-spacing: .3px; }
+  header p { margin: 4px 0; opacity: .9; }
+  main { max-width: 1040px; margin: -24px auto 30px; padding: 0 16px; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; }
+  .card { background: #fff; border-radius: 14px; box-shadow: 0 3px 14px rgba(0,0,0,.08); padding: 22px; display: flex; flex-direction: column; }
+  .num { font-size: .8rem; font-weight: 700; color: #2f5597; letter-spacing: 1px; }
+  .card h2 { font-size: 1.15rem; margin: 6px 0 4px; color: #1f3864; }
+  .tool { font-size: .82rem; color: #6a7387; margin-bottom: 10px; }
+  .card ul { padding-left: 18px; margin: 0 0 14px; font-size: .9rem; line-height: 1.5; flex: 1; }
+  .links { display: flex; flex-wrap: wrap; gap: 8px; }
+  .links a { text-decoration: none; font-size: .85rem; font-weight: 600; padding: 7px 12px; border-radius: 8px; background: #dce6f2; color: #1f3864; }
+  .links a.main { background: #1f3864; color: #fff; }
+  .links a:hover { filter: brightness(1.08); }
+  .extra { max-width: 1040px; margin: 0 auto 30px; padding: 0 16px; }
+  .extra .card { flex-direction: row; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; }
+  footer { text-align: center; font-size: .8rem; color: #6a7387; padding: 10px 20px 30px; max-width: 800px; margin: 0 auto; line-height: 1.5; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Maja Kovačević</h1>
+  <p>Financije i rad s klijentima · prvostupnica poslovne informatike (FTRR Požega)</p>
+  <p>Projekti: blagajničko poslovanje, platni promet, sprječavanje pranja novca, e-usluge, obračun plaće</p>
+</header>
+
+<main>
+  <article class="card">
+    <span class="num">PROJEKT 1</span>
+    <h2>Simulacija blagajničkog poslovanja</h2>
+    <div class="tool">Excel</div>
+    <ul>
+      <li>Blagajnički dnevnik uplata i isplata s dnevnim saldom</li>
+      <li>Specifikacija gotovine po apoenima</li>
+      <li>Kontrola i evidencija manjka i viška</li>
+      <li>Mjenjački obračun prema tečajnoj listi</li>
+      <li>Primopredaja blagajne i dnevno izvješće</li>
+    </ul>
+    <div class="links">
+      <a class="main" href="01-blagajnicko-poslovanje/Simulacija_blagajnickog_poslovanja_pregled.pdf">PDF pregled</a>
+      <a href="01-blagajnicko-poslovanje/Simulacija_blagajnickog_poslovanja.xlsx">Excel</a>
+      <a href="https://github.com/MJKVCVC/fina/tree/main/01-blagajnicko-poslovanje">Opis</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <span class="num">PROJEKT 2</span>
+    <h2>Kontrola naloga za plaćanje</h2>
+    <div class="tool">Excel</div>
+    <ul>
+      <li>30 primjera naloga HUB-3A</li>
+      <li>Automatska provjera IBAN-a (kontrolni broj MOD 97)</li>
+      <li>Kontrola modela, poziva na broj, iznosa i datuma</li>
+      <li>Označavanje neispravnih naloga i razloga odbijanja</li>
+      <li>Zbirni pregled po vrsti plaćanja</li>
+    </ul>
+    <div class="links">
+      <a class="main" href="02-kontrola-naloga-za-placanje/Kontrola_naloga_HUB-3A_pregled.pdf">PDF pregled</a>
+      <a href="02-kontrola-naloga-za-placanje/Kontrola_naloga_HUB-3A.xlsx">Excel</a>
+      <a href="https://github.com/MJKVCVC/fina/tree/main/02-kontrola-naloga-za-placanje">Opis</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <span class="num">PROJEKT 3</span>
+    <h2>Priručnik o sprječavanju pranja novca</h2>
+    <div class="tool">Word</div>
+    <ul>
+      <li>Obveze iz Zakona o SPNFT-u za rad na šalteru</li>
+      <li>Identifikacija i dubinska analiza stranke</li>
+      <li>Indikatori sumnjivih transakcija na primjerima</li>
+      <li>Kontrolna lista za gotovinske transakcije</li>
+    </ul>
+    <div class="links">
+      <a class="main" href="03-prirucnik-spnft/Prirucnik_o_sprjecavanju_pranja_novca.pdf">PDF</a>
+      <a href="03-prirucnik-spnft/Prirucnik_o_sprjecavanju_pranja_novca.docx">Word</a>
+      <a href="https://github.com/MJKVCVC/fina/tree/main/03-prirucnik-spnft">Opis</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <span class="num">PROJEKT 4</span>
+    <h2>Vodič kroz e-usluge za poduzetnike</h2>
+    <div class="tool">Word</div>
+    <ul>
+      <li>Digitalni certifikati: vrste, namjena i postupak izdavanja</li>
+      <li>e-Račun i Fiskalizacija 2.0 za male poduzetnike</li>
+      <li>Upute za stranke napisane jednostavnim jezikom</li>
+    </ul>
+    <div class="links">
+      <a class="main" href="04-vodic-e-usluge-poduzetnici/Vodic_kroz_e-usluge_za_poduzetnike.pdf">PDF</a>
+      <a href="04-vodic-e-usluge-poduzetnici/Vodic_kroz_e-usluge_za_poduzetnike.docx">Word</a>
+      <a href="https://github.com/MJKVCVC/fina/tree/main/04-vodic-e-usluge-poduzetnici">Opis</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <span class="num">PROJEKT 5</span>
+    <h2>Web kalkulator obračuna plaće</h2>
+    <div class="tool">HTML, CSS, JavaScript · GitHub Pages</div>
+    <ul>
+      <li>Izračun neto plaće iz bruto iznosa prema važećim stopama</li>
+      <li>Doprinosi za mirovinsko (I. i II. stup) i porez na dohodak</li>
+      <li>Osobni odbitak i olakšice za uzdržavane članove</li>
+      <li>Ispis obračunske liste</li>
+    </ul>
+    <div class="links">
+      <a class="main" href="05-kalkulator-place/">Otvori aplikaciju</a>
+      <a href="https://github.com/MJKVCVC/fina/tree/main/05-kalkulator-place">Opis i kod</a>
+    </div>
+  </article>
+</main>
+
+<section class="extra">
+  <div class="card">
+    <div><strong>Pojmovnik</strong> – sve kratice i pojmovi iz projekata (IBAN, HUB-3A, SPNFT, PEP, PKI, eIDAS, JIR, ZKI…)</div>
+    <div class="links"><a class="main" href="https://github.com/MJKVCVC/fina/blob/main/POJMOVNIK.md">Otvori pojmovnik</a></div>
+  </div>
+</section>
+
+<footer>Svi podaci u primjerima (osobe, tvrtke, IBAN-i, OIB-i, iznosi, tečajevi) izmišljeni su. Naknade, rokovi i pravila provjereni su na fina.hr i porezna-uprava.gov.hr u prosincu 2026. Materijali su edukativni i nisu službeni dokumenti nijedne institucije.</footer>
+</body>
+</html>
